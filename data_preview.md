@@ -1,16 +1,16 @@
 # Mutual Fund Data Preview
 
 This file provides a factual summary of the data extracted from INDmoney for the 7 supported mutual funds. 
-**Last Sync: 27 Nov 2026**
+**Last Sync: 01 Dec 2026**
 
 | Fund Name | NAV | Expense Ratio | AUM | Risk Category | Source Link |
 |---|---|---|---|---|---|
-| ICICI Prudential Large Cap Fund | ₹125.64 | 1.01% | ₹76352 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth-2995) |
-| HDFC Flexi Cap Fund | ₹2410.36 | 0.77% | ₹108547 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/hdfc-flexi-cap-fund-direct-plan-growth-option-3184) |
-| Kotak Large Cap Fund | ₹689.89 | 0.76% | ₹10514 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/kotak-large-cap-direct-growth-3941) |
-| Bank of India Flexi Cap Fund | ₹42.97 | 0.85% | ₹3098 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth-1005920) |
-| HDFC Small Cap Fund | ₹155.45 | 0.8% | ₹38960 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/hdfc-small-cap-fund-direct-growth-option-3580) |
-| Mahindra Manulife Mid Cap Fund | ₹40.40 | 0.75% | ₹5058 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/mahindra-manulife-mid-cap-fund-direct-growth-3109) |
-| Motilal Oswal Large and Midcap Fund | ₹40.68 | 0.93% | ₹19716 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth-1005201) |
+| ICICI Prudential Large Cap Fund | ₹127.03 | 1.01% | ₹76352 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth-2995) |
+| HDFC Flexi Cap Fund | ₹2440.97 | 0.77% | ₹108547 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/hdfc-flexi-cap-fund-direct-plan-growth-option-3184) |
+| Kotak Large Cap Fund | ₹699.29 | 0.76% | ₹10514 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/kotak-large-cap-direct-growth-3941) |
+| Bank of India Flexi Cap Fund | ₹43.78 | 0.85% | ₹3098 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth-1005920) |
+| HDFC Small Cap Fund | ₹156.25 | 0.79% | ₹40801 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/hdfc-small-cap-fund-direct-growth-option-3580) |
+| Mahindra Manulife Mid Cap Fund | ₹40.86 | 0.76% | ₹4892 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/mahindra-manulife-mid-cap-fund-direct-growth-3109) |
+| Motilal Oswal Large and Midcap Fund | ₹41.57 | 0.93% | ₹19716 Cr | Very High Risk | [Link](https://www.indmoney.com/mutual-funds/motilal-oswal-large-and-midcap-fund-direct-growth-1005201) |
 ---
 *Note: Data is synchronized daily via GitHub Actions at 10:00 AM IST.*
